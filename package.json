@@ -1,0 +1,25 @@
+{
+  "name": "depmend",
+  "version": "0.1.0",
+  "description": "Reachability-aware autonomous dependency remediation CLI + GitHub Action",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "depmend": "packages/cli/bin/depmend.js"
+  },
+  "devDependencies": {
+    "turbo": "^1.13.0",
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
