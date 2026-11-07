@@ -15,7 +15,14 @@
     "noEmitOnError": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-    "noFallthroughCasesInSwitch": true
+    "noFallthroughCasesInSwitch": true,
+    "baseUrl": ".",
+    "paths": {
+      "@depmend/scanner": ["packages/scanner/src/index.ts"],
+      "@depmend/reachability": ["packages/reachability/src/index.ts"],
+      "@depmend/remediation": ["packages/remediation/src/index.ts"],
+      "@depmend/core": ["packages/core/src/index.ts"]
+    }
   },
   "include": ["packages/*/src"],
   "exclude": ["node_modules", "dist", "**/*.test.ts", "**/*.spec.ts"]
