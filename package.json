@@ -1,5 +1,5 @@
 {
-  "name": "@zkzwilliamzhou/depmend",
+  "name": "@zkz-william/depmend",
   "version": "0.1.0",
   "description": "Reachability-aware autonomous dependency remediation CLI + GitHub Action",
   "private": true,
