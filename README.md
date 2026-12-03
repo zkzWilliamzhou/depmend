@@ -31,7 +31,7 @@ Installation
 
 # CLI (global)
 
-> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Source version is 0.1.0. Install directly from GitHub until the first registry release.
 npm install -g github:zkzWilliamzhou/depmend
 
 # Or use npx
