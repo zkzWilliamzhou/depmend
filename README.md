@@ -30,7 +30,9 @@ Human reviews before merge	✅	✅
 Installation
 
 # CLI (global)
-npm install -g depmend
+
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+npm install -g github:zkzWilliamzhou/depmend
 
 # Or use npx
 npx depmend scan
